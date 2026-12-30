@@ -4,9 +4,17 @@ Brooklyn Huynh · Franka Panda · MuJoCo simulation
 
 A seven-axis arm sorted two cubes onto colored pads. After each transfer, the adaptive controller parked the arm, measured the scene again and planned the remaining placements. A single failed closure or displaced cube tested whether that feedback changed the outcome.
 
-[Clean demonstration](media/clean.mp4) · [Matched comparison](media/comparison.mp4) · [Technical report](REPORT.md) · [Learning guide](LEARN.md) · [Trial records](results/trials.csv)
+[MuJoCo demonstration](media/panda-sort.mp4) · [Matched comparison](media/comparison.mp4) · [Technical report](REPORT.md) · [Learning guide](LEARN.md) · [Trial records](results/trials.csv)
 
-![Panda sorting on the tabletop](media/preview.jpg)
+[![Panda sorting in MuJoCo](media/panda-sort.png)](media/panda-sort.mp4)
+
+### Direct simulator recordings
+
+[Sorting](media/panda-sort.mp4) · [Object displacement](media/panda-shift.mp4) · [Grasp retry](media/panda-retry.mp4) · [Reversed layout](media/panda-reverse.mp4) · [Side camera](media/panda-side.mp4)
+
+These five silent clips came directly from MuJoCo's offscreen Renderer (EGL) during physics execution. The simulation loop passed the live MjData to the renderer after stepping. The free camera used a display-only model with MuJoCo's built-in checker texture at the table surface, a gradient sky and a hidden tabletop box. The original tabletop remained active for contacts and the controller's RGB camera. No desktop controls, captions, charts or synthetic motion were added. The thumbnail is a decoded frame.
+
+At 500 physics steps per simulated second, recording one frame every 40 steps and encoding at 25 fps gives 2x playback. These are direct offscreen captures, without a desktop window recording. Each run had to match the full corresponding seed 100 log, including observations, commands and final poses.
 
 ## Measured results
 
@@ -76,12 +84,13 @@ python run.py batch
 python ablation.py
 python analysis.py
 python goals.py model.gguf  # optional
+python film.py panda-sort panda-shift panda-retry panda-reverse panda-side
 python film.py clean normal replan retry stale reversed
 sh compare.sh
 python verify.py
 ```
 
-The raw JSON includes measured positions, commands, final simulated centers and errors. CSV contains one summary row per episode. Rendering reruns each listed trial and checks equality with its record before replaying sampled states at twice simulation speed. Use a matching environment for exact floating-point comparisons. The comparison holds the shorter final frame until recovery ends.
+The raw JSON includes measured positions, commands, final simulated centers and errors. CSV contains one summary row per episode. The original plain-table clips below used sampled state replay in MuJoCo. The current capture command streams directly from each simulation and checks the record after completion. Use a matching environment for exact floating-point comparisons. The comparison holds the shorter final frame until recovery ends.
 
 | Clip | Seed 100 |
 |---|---|

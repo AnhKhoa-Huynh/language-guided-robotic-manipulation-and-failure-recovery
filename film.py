@@ -1,19 +1,19 @@
 from run import Bench, trial, json, Path, sys
 import subprocess as sp
-from world import mj
+from world import mj, model
 
 
 def capture(w, seed, case, policy, az=136, elev=-24, *, name):
-    log = trial(w, seed, case, policy, True)
     ref = json.loads(Path(f"results/{seed}.json").read_text())
-    assert log in ref
     cam = mj.MjvCamera()
     mj.mjv_defaultCamera(cam)
     cam.lookat[:] = [0.29, 0, 0.37]
     cam.distance = 1.62
     cam.azimuth = az
     cam.elevation = elev
-    with mj.Renderer(w.m, height=540, width=960) as render:
+    scene = model(viewer=True) if name.startswith("panda-") else w.m
+    frames = 0
+    with mj.Renderer(scene, height=540, width=960) as render:
         with sp.Popen(
             [
                 "ffmpeg",
@@ -44,13 +44,17 @@ def capture(w, seed, case, policy, az=136, elev=-24, *, name):
             ],
             stdin=sp.PIPE,
         ) as ff:
-            for q in w.frames[::2]:
-                w.d.qpos[:] = q
-                mj.mj_forward(w.m, w.d)
-                render.update_scene(w.d, camera=cam, scene_option=w.opt)
-                ff.stdin.write(render.render().tobytes())
-        assert ff.returncode == 0
-    print(name, len(w.frames[::2]), flush=True)
+
+            def stream(data):
+                nonlocal frames
+                frames += 1
+                if frames % 2:
+                    render.update_scene(data, camera=cam, scene_option=w.opt)
+                    ff.stdin.write(render.render().tobytes())
+
+            log = trial(w, seed, case, policy, stream)
+        assert ff.returncode == 0 and log in ref
+    print(name, (frames + 1) // 2, flush=True)
 
 
 if __name__ == "__main__":

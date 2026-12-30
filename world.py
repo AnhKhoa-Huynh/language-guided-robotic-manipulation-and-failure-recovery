@@ -7,7 +7,7 @@ colors = {"red": ".94 .09 .045", "blue": ".035 .16 .96"}
 home = np.array([0, -0.94, 0, -2.15, 0, 1.21, 0.7854])
 
 
-def model():
+def model(viewer=False):
     xml = (
         Path("panda/panda.xml")
         .read_text()
@@ -28,6 +28,19 @@ def model():
         scene += f'<geom type="box" size=".07 .07 .0005" pos="{x} {y} 0" rgba="{shade} 1" contype="0" conaffinity="0"/>'
     for c, rgb in colors.items():
         scene += f'<body name="{c}"><freejoint/><geom type="box" size=".02 .02 .02" mass=".045" friction="2 .01 .001" solref=".005 1" rgba="{rgb} 1"/></body>'
+    if viewer:
+        # Display-only model. Render the tabletop as a continuous checker plane.
+        xml = xml.replace(
+            "<asset>",
+            """<asset>
+        <texture type="skybox" builtin="gradient" rgb1=".3 .5 .7" rgb2="0 0 0" width="512" height="3072"/>
+        <texture type="2d" name="grid" builtin="checker" mark="edge" rgb1=".2 .3 .4" rgb2=".1 .2 .3" markrgb=".8 .8 .8" width="512" height="512"/>
+        <material name="floor" texture="grid" texuniform="true" texrepeat="5 5" reflectance=".15"/>""",
+        )
+        scene = scene.replace(
+            'size="3 3 .1" pos="0 0 -.052" rgba=".12 .18 .24 1"',
+            'size="0 0 .1" material="floor"',
+        ).replace('rgba=".72 .75 .73 1"', 'rgba="0 0 0 0"')
     m = mj.MjModel.from_xml_string(xml.replace("</worldbody>", scene + "</worldbody>"))
     m.body_gravcomp[1 : m.body("red").id] = 1
     m.actuator_gainprm[7, 0] *= 6
@@ -44,7 +57,7 @@ class Bench:
         self.k = mj.MjData(self.m)
 
     def reset(self, seed, novel=False, record=False):
-        self.frames = [] if record else None
+        self.frames = record if callable(record) else ([] if record else None)
         self.d = d = mj.MjData(self.m)
         d.qpos[:7] = d.ctrl[:7] = home
         d.qpos[7:9] = 0.04
@@ -65,7 +78,10 @@ class Bench:
         for _ in range(n):
             mj.mj_step(self.m, self.d)
             if round(self.d.time * 500) % 20 == 0:
-                self.frames.append(self.d.qpos.copy())
+                if callable(self.frames):
+                    self.frames(self.d)
+                else:
+                    self.frames.append(self.d.qpos.copy())
 
     def observe(self):
         self.cam.update_scene(self.d, camera="eye", scene_option=self.opt)
