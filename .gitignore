@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.gguf
+panda/assets/
+panda/panda.xml
+panda/README.md
+*.tmp

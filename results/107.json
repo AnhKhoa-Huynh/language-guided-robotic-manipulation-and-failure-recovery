@@ -1,0 +1,1049 @@
+[
+  {
+    "seed": 107,
+    "case": "nominal",
+    "policy": "open",
+    "instruction": "Place blue on the southern pad and red on the northern pad.",
+    "code": "A",
+    "attempts": 2,
+    "wrong": 0,
+    "clarify": false,
+    "success": true,
+    "recovered": false,
+    "status": "complete",
+    "seconds": 18.58,
+    "steps": 9290,
+    "errors_mm": [
+      1.1284567020761955,
+      0.1447329967957855
+    ],
+    "observations": [
+      {
+        "red": [
+          0.4635,
+          0.0735
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      }
+    ],
+    "actions": [
+      [
+        0.2,
+        "red",
+        [
+          0.4635,
+          0.0735
+        ],
+        "north"
+      ],
+      [
+        9.38,
+        "blue",
+        [
+          0.4455,
+          -0.0675
+        ],
+        "south"
+      ]
+    ],
+    "final": {
+      "red": [
+        0.44260304043368776,
+        0.23331178088160276,
+        0.019957398275962993
+      ],
+      "blue": [
+        0.44109935608558903,
+        -0.23339716038424896,
+        0.01995739827596301
+      ]
+    }
+  },
+  {
+    "seed": 107,
+    "case": "nominal",
+    "policy": "verify",
+    "instruction": "Place blue on the southern pad and red on the northern pad.",
+    "code": "A",
+    "attempts": 2,
+    "wrong": 0,
+    "clarify": false,
+    "success": true,
+    "recovered": false,
+    "status": "complete",
+    "seconds": 18.58,
+    "steps": 9290,
+    "errors_mm": [
+      1.1284567020761955,
+      0.1447329967957855,
+      0.8182942812401253,
+      0.14473299679577795,
+      0.8182942812401253,
+      1.0069850710849317
+    ],
+    "observations": [
+      {
+        "red": [
+          0.4635,
+          0.0735
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      },
+      {
+        "red": [
+          0.4425,
+          0.2325
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      },
+      {
+        "red": [
+          0.4425,
+          0.2325
+        ],
+        "blue": [
+          0.4413268156424581,
+          -0.23241620111731845
+        ]
+      }
+    ],
+    "actions": [
+      [
+        0.2,
+        "red",
+        [
+          0.4635,
+          0.0735
+        ],
+        "north"
+      ],
+      [
+        9.38,
+        "blue",
+        [
+          0.4455,
+          -0.0675
+        ],
+        "south"
+      ]
+    ],
+    "final": {
+      "red": [
+        0.44260304043368776,
+        0.23331178088160276,
+        0.019957398275962993
+      ],
+      "blue": [
+        0.44109935608558903,
+        -0.23339716038424896,
+        0.01995739827596301
+      ]
+    }
+  },
+  {
+    "seed": 107,
+    "case": "nominal",
+    "policy": "adaptive",
+    "instruction": "Place blue on the southern pad and red on the northern pad.",
+    "code": "A",
+    "attempts": 2,
+    "wrong": 0,
+    "clarify": false,
+    "success": true,
+    "recovered": false,
+    "status": "complete",
+    "seconds": 18.58,
+    "steps": 9290,
+    "errors_mm": [
+      1.1284567020761955,
+      0.1447329967957855,
+      0.8182942812401253,
+      0.14473299679577795,
+      0.8182942812401253,
+      1.0069850710849317
+    ],
+    "observations": [
+      {
+        "red": [
+          0.4635,
+          0.0735
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      },
+      {
+        "red": [
+          0.4425,
+          0.2325
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      },
+      {
+        "red": [
+          0.4425,
+          0.2325
+        ],
+        "blue": [
+          0.4413268156424581,
+          -0.23241620111731845
+        ]
+      }
+    ],
+    "actions": [
+      [
+        0.2,
+        "red",
+        [
+          0.4635,
+          0.0735
+        ],
+        "north"
+      ],
+      [
+        9.38,
+        "blue",
+        [
+          0.4455,
+          -0.0675
+        ],
+        "south"
+      ]
+    ],
+    "final": {
+      "red": [
+        0.44260304043368776,
+        0.23331178088160276,
+        0.019957398275962993
+      ],
+      "blue": [
+        0.44109935608558903,
+        -0.23339716038424896,
+        0.01995739827596301
+      ]
+    }
+  },
+  {
+    "seed": 107,
+    "case": "shift",
+    "policy": "open",
+    "instruction": "Place blue on the southern pad and red on the northern pad.",
+    "code": "A",
+    "attempts": 2,
+    "wrong": 0,
+    "clarify": false,
+    "success": false,
+    "recovered": false,
+    "status": "unverified miss",
+    "seconds": 18.88,
+    "steps": 9440,
+    "errors_mm": [
+      1.1284567020761955,
+      0.1447329967957855
+    ],
+    "observations": [
+      {
+        "red": [
+          0.4635,
+          0.0735
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      }
+    ],
+    "actions": [
+      [
+        0.5,
+        "red",
+        [
+          0.4635,
+          0.0735
+        ],
+        "north"
+      ],
+      [
+        9.68,
+        "blue",
+        [
+          0.4455,
+          -0.0675
+        ],
+        "south"
+      ]
+    ],
+    "final": {
+      "red": [
+        0.36930966952278244,
+        0.07428603421829964,
+        0.019957398275963018
+      ],
+      "blue": [
+        0.441099356085584,
+        -0.23339716038424918,
+        0.019957398275962983
+      ]
+    }
+  },
+  {
+    "seed": 107,
+    "case": "shift",
+    "policy": "verify",
+    "instruction": "Place blue on the southern pad and red on the northern pad.",
+    "code": "A",
+    "attempts": 1,
+    "wrong": 0,
+    "clarify": false,
+    "success": false,
+    "recovered": false,
+    "status": "miss",
+    "seconds": 9.68,
+    "steps": 4840,
+    "errors_mm": [
+      1.1284567020761955,
+      0.1447329967957855,
+      1.2783539809209286,
+      0.14473299679577795
+    ],
+    "observations": [
+      {
+        "red": [
+          0.4635,
+          0.0735
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      },
+      {
+        "red": [
+          0.37039285714285713,
+          0.07360714285714287
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      }
+    ],
+    "actions": [
+      [
+        0.5,
+        "red",
+        [
+          0.4635,
+          0.0735
+        ],
+        "north"
+      ]
+    ],
+    "final": {
+      "red": [
+        0.36930966952278244,
+        0.07428603421829964,
+        0.019957398275963014
+      ],
+      "blue": [
+        0.4453558596495021,
+        -0.06748691566891957,
+        0.01995739827596301
+      ]
+    }
+  },
+  {
+    "seed": 107,
+    "case": "shift",
+    "policy": "adaptive",
+    "instruction": "Place blue on the southern pad and red on the northern pad.",
+    "code": "A",
+    "attempts": 2,
+    "wrong": 0,
+    "clarify": false,
+    "success": false,
+    "recovered": false,
+    "status": "ik",
+    "seconds": 11.42,
+    "steps": 5710,
+    "errors_mm": [
+      1.1284567020761955,
+      0.1447329967957855,
+      1.2783539809209286,
+      0.14473299679577795
+    ],
+    "observations": [
+      {
+        "red": [
+          0.4635,
+          0.0735
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      },
+      {
+        "red": [
+          0.37039285714285713,
+          0.07360714285714287
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      }
+    ],
+    "actions": [
+      [
+        0.5,
+        "red",
+        [
+          0.4635,
+          0.0735
+        ],
+        "north"
+      ],
+      [
+        9.68,
+        "red",
+        [
+          0.37039285714285713,
+          0.07360714285714287
+        ],
+        "north"
+      ]
+    ],
+    "final": {
+      "red": [
+        0.36930966952278244,
+        0.07428603421829964,
+        0.019957398275963014
+      ],
+      "blue": [
+        0.4453558596495021,
+        -0.06748691566891957,
+        0.01995739827596301
+      ]
+    }
+  },
+  {
+    "seed": 107,
+    "case": "jam",
+    "policy": "open",
+    "instruction": "Place blue on the southern pad and red on the northern pad.",
+    "code": "A",
+    "attempts": 2,
+    "wrong": 0,
+    "clarify": false,
+    "success": false,
+    "recovered": false,
+    "status": "unverified miss",
+    "seconds": 18.58,
+    "steps": 9290,
+    "errors_mm": [
+      1.1284567020761955,
+      0.1447329967957855
+    ],
+    "observations": [
+      {
+        "red": [
+          0.4635,
+          0.0735
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      }
+    ],
+    "actions": [
+      [
+        0.2,
+        "red",
+        [
+          0.4635,
+          0.0735
+        ],
+        "north"
+      ],
+      [
+        9.38,
+        "blue",
+        [
+          0.4455,
+          -0.0675
+        ],
+        "south"
+      ]
+    ],
+    "final": {
+      "red": [
+        0.46430966952278246,
+        0.07428603421829964,
+        0.019957398275963018
+      ],
+      "blue": [
+        0.44109935608559886,
+        -0.23339716038424796,
+        0.01995739827596302
+      ]
+    }
+  },
+  {
+    "seed": 107,
+    "case": "jam",
+    "policy": "verify",
+    "instruction": "Place blue on the southern pad and red on the northern pad.",
+    "code": "A",
+    "attempts": 1,
+    "wrong": 0,
+    "clarify": false,
+    "success": false,
+    "recovered": false,
+    "status": "miss",
+    "seconds": 9.38,
+    "steps": 4690,
+    "errors_mm": [
+      1.1284567020761955,
+      0.1447329967957855,
+      1.1284567020761955,
+      0.14473299679577795
+    ],
+    "observations": [
+      {
+        "red": [
+          0.4635,
+          0.0735
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      },
+      {
+        "red": [
+          0.4635,
+          0.0735
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      }
+    ],
+    "actions": [
+      [
+        0.2,
+        "red",
+        [
+          0.4635,
+          0.0735
+        ],
+        "north"
+      ]
+    ],
+    "final": {
+      "red": [
+        0.46430966952278246,
+        0.07428603421829964,
+        0.019957398275963018
+      ],
+      "blue": [
+        0.4453558596495021,
+        -0.06748691566891957,
+        0.01995739827596301
+      ]
+    }
+  },
+  {
+    "seed": 107,
+    "case": "jam",
+    "policy": "adaptive",
+    "instruction": "Place blue on the southern pad and red on the northern pad.",
+    "code": "A",
+    "attempts": 3,
+    "wrong": 0,
+    "clarify": false,
+    "success": true,
+    "recovered": true,
+    "status": "complete",
+    "seconds": 27.76,
+    "steps": 13880,
+    "errors_mm": [
+      1.1284567020761955,
+      0.1447329967957855,
+      1.1284567020761955,
+      0.14473299679577795,
+      0.8182942812379557,
+      0.14473299679577795,
+      0.8182942812379557,
+      1.0069850710875878
+    ],
+    "observations": [
+      {
+        "red": [
+          0.4635,
+          0.0735
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      },
+      {
+        "red": [
+          0.4635,
+          0.0735
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      },
+      {
+        "red": [
+          0.4425,
+          0.2325
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      },
+      {
+        "red": [
+          0.4425,
+          0.2325
+        ],
+        "blue": [
+          0.4413268156424581,
+          -0.23241620111731845
+        ]
+      }
+    ],
+    "actions": [
+      [
+        0.2,
+        "red",
+        [
+          0.4635,
+          0.0735
+        ],
+        "north"
+      ],
+      [
+        9.38,
+        "red",
+        [
+          0.4635,
+          0.0735
+        ],
+        "north"
+      ],
+      [
+        18.56,
+        "blue",
+        [
+          0.4455,
+          -0.0675
+        ],
+        "south"
+      ]
+    ],
+    "final": {
+      "red": [
+        0.44260304043367993,
+        0.23331178088160157,
+        0.019957398275963004
+      ],
+      "blue": [
+        0.44109935608558326,
+        -0.23339716038425035,
+        0.019957398275962993
+      ]
+    }
+  },
+  {
+    "seed": 107,
+    "case": "ambiguous",
+    "policy": "open",
+    "instruction": "Put red and blue on the north pad.",
+    "code": "C",
+    "attempts": 0,
+    "wrong": 0,
+    "clarify": true,
+    "success": false,
+    "recovered": false,
+    "status": "clarify",
+    "seconds": 0.2,
+    "steps": 100,
+    "errors_mm": [
+      1.1284567020761955,
+      0.1447329967957855
+    ],
+    "observations": [
+      {
+        "red": [
+          0.4635,
+          0.0735
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      }
+    ],
+    "actions": [],
+    "final": {
+      "red": [
+        0.46430966952278246,
+        0.07428603421829964,
+        0.01995731149922493
+      ],
+      "blue": [
+        0.4453558596495021,
+        -0.06748691566891948,
+        0.01995731149922493
+      ]
+    }
+  },
+  {
+    "seed": 107,
+    "case": "ambiguous",
+    "policy": "verify",
+    "instruction": "Put red and blue on the north pad.",
+    "code": "C",
+    "attempts": 0,
+    "wrong": 0,
+    "clarify": true,
+    "success": false,
+    "recovered": false,
+    "status": "clarify",
+    "seconds": 0.2,
+    "steps": 100,
+    "errors_mm": [
+      1.1284567020761955,
+      0.1447329967957855
+    ],
+    "observations": [
+      {
+        "red": [
+          0.4635,
+          0.0735
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      }
+    ],
+    "actions": [],
+    "final": {
+      "red": [
+        0.46430966952278246,
+        0.07428603421829964,
+        0.01995731149922493
+      ],
+      "blue": [
+        0.4453558596495021,
+        -0.06748691566891948,
+        0.01995731149922493
+      ]
+    }
+  },
+  {
+    "seed": 107,
+    "case": "ambiguous",
+    "policy": "adaptive",
+    "instruction": "Put red and blue on the north pad.",
+    "code": "C",
+    "attempts": 0,
+    "wrong": 0,
+    "clarify": true,
+    "success": false,
+    "recovered": false,
+    "status": "clarify",
+    "seconds": 0.2,
+    "steps": 100,
+    "errors_mm": [
+      1.1284567020761955,
+      0.1447329967957855
+    ],
+    "observations": [
+      {
+        "red": [
+          0.4635,
+          0.0735
+        ],
+        "blue": [
+          0.4455,
+          -0.0675
+        ]
+      }
+    ],
+    "actions": [],
+    "final": {
+      "red": [
+        0.46430966952278246,
+        0.07428603421829964,
+        0.01995731149922493
+      ],
+      "blue": [
+        0.4453558596495021,
+        -0.06748691566891948,
+        0.01995731149922493
+      ]
+    }
+  },
+  {
+    "seed": 107,
+    "case": "reversed",
+    "policy": "open",
+    "instruction": "Place blue on the southern pad and red on the northern pad.",
+    "code": "A",
+    "attempts": 2,
+    "wrong": 0,
+    "clarify": false,
+    "success": true,
+    "recovered": false,
+    "status": "complete",
+    "seconds": 18.64,
+    "steps": 9320,
+    "errors_mm": [
+      1.1284567019599243,
+      0.14473299686105714
+    ],
+    "observations": [
+      {
+        "red": [
+          0.4635,
+          -0.0765
+        ],
+        "blue": [
+          0.4455,
+          0.0825
+        ]
+      }
+    ],
+    "actions": [
+      [
+        0.2,
+        "red",
+        [
+          0.4635,
+          -0.0765
+        ],
+        "north"
+      ],
+      [
+        9.42,
+        "blue",
+        [
+          0.4455,
+          0.0825
+        ],
+        "south"
+      ]
+    ],
+    "final": {
+      "red": [
+        0.4442338629887478,
+        0.23236096021172795,
+        0.019957398275963014
+      ],
+      "blue": [
+        0.443389880389051,
+        -0.23252004181316913,
+        0.019957398275963007
+      ]
+    }
+  },
+  {
+    "seed": 107,
+    "case": "reversed",
+    "policy": "verify",
+    "instruction": "Place blue on the southern pad and red on the northern pad.",
+    "code": "A",
+    "attempts": 2,
+    "wrong": 0,
+    "clarify": false,
+    "success": true,
+    "recovered": false,
+    "status": "complete",
+    "seconds": 18.64,
+    "steps": 9320,
+    "errors_mm": [
+      1.1284567019599243,
+      0.14473299686105714,
+      1.27374840293735,
+      0.14473299686105714,
+      1.27374840293735,
+      0.8901060504752825
+    ],
+    "observations": [
+      {
+        "red": [
+          0.4635,
+          -0.0765
+        ],
+        "blue": [
+          0.4455,
+          0.0825
+        ]
+      },
+      {
+        "red": [
+          0.4455,
+          0.2325
+        ],
+        "blue": [
+          0.4455,
+          0.0825
+        ]
+      },
+      {
+        "red": [
+          0.4455,
+          0.2325
+        ],
+        "blue": [
+          0.4425,
+          -0.2325
+        ]
+      }
+    ],
+    "actions": [
+      [
+        0.2,
+        "red",
+        [
+          0.4635,
+          -0.0765
+        ],
+        "north"
+      ],
+      [
+        9.42,
+        "blue",
+        [
+          0.4455,
+          0.0825
+        ],
+        "south"
+      ]
+    ],
+    "final": {
+      "red": [
+        0.4442338629887478,
+        0.23236096021172795,
+        0.019957398275963014
+      ],
+      "blue": [
+        0.443389880389051,
+        -0.23252004181316913,
+        0.019957398275963007
+      ]
+    }
+  },
+  {
+    "seed": 107,
+    "case": "reversed",
+    "policy": "adaptive",
+    "instruction": "Place blue on the southern pad and red on the northern pad.",
+    "code": "A",
+    "attempts": 2,
+    "wrong": 0,
+    "clarify": false,
+    "success": true,
+    "recovered": false,
+    "status": "complete",
+    "seconds": 18.64,
+    "steps": 9320,
+    "errors_mm": [
+      1.1284567019599243,
+      0.14473299686105714,
+      1.27374840293735,
+      0.14473299686105714,
+      1.27374840293735,
+      0.8901060504752825
+    ],
+    "observations": [
+      {
+        "red": [
+          0.4635,
+          -0.0765
+        ],
+        "blue": [
+          0.4455,
+          0.0825
+        ]
+      },
+      {
+        "red": [
+          0.4455,
+          0.2325
+        ],
+        "blue": [
+          0.4455,
+          0.0825
+        ]
+      },
+      {
+        "red": [
+          0.4455,
+          0.2325
+        ],
+        "blue": [
+          0.4425,
+          -0.2325
+        ]
+      }
+    ],
+    "actions": [
+      [
+        0.2,
+        "red",
+        [
+          0.4635,
+          -0.0765
+        ],
+        "north"
+      ],
+      [
+        9.42,
+        "blue",
+        [
+          0.4455,
+          0.0825
+        ],
+        "south"
+      ]
+    ],
+    "final": {
+      "red": [
+        0.4442338629887478,
+        0.23236096021172795,
+        0.019957398275963014
+      ],
+      "blue": [
+        0.443389880389051,
+        -0.23252004181316913,
+        0.019957398275963007
+      ]
+    }
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "text": "Move the red cube north, then the blue one south.",
+    "label": "A",
+    "llm": "C",
+    "seconds": 30.804731020000077,
+    "rules": "A"
+  },
+  {
+    "text": "Blue goes south. Red goes north.",
+    "label": "A",
+    "llm": "C",
+    "seconds": 22.42990453999994,
+    "rules": "A"
+  },
+  {
+    "text": "North gets red and south gets blue.",
+    "label": "A",
+    "llm": "C",
+    "seconds": 22.246070341000063,
+    "rules": "A"
+  },
+  {
+    "text": "Place blue on the southern pad and red on the northern pad.",
+    "label": "A",
+    "llm": "C",
+    "seconds": 20.17742223999994,
+    "rules": "A"
+  },
+  {
+    "text": "Carry red south and blue north.",
+    "label": "B",
+    "llm": "C",
+    "seconds": 20.355379888000016,
+    "rules": "B"
+  },
+  {
+    "text": "Put blue on the north target and red on the south target.",
+    "label": "B",
+    "llm": "C",
+    "seconds": 25.111141355000086,
+    "rules": "B"
+  },
+  {
+    "text": "South for red, north for blue.",
+    "label": "B",
+    "llm": "C",
+    "seconds": 32.26623806099997,
+    "rules": "B"
+  },
+  {
+    "text": "Blue belongs up north, red down south.",
+    "label": "B",
+    "llm": "C",
+    "seconds": 30.654778655999962,
+    "rules": "B"
+  },
+  {
+    "text": "Put a cube on the north pad.",
+    "label": "C",
+    "llm": "A",
+    "seconds": 34.25696856000002,
+    "rules": "C"
+  },
+  {
+    "text": "Sort red and blue.",
+    "label": "C",
+    "llm": "C",
+    "seconds": 41.56889655599991,
+    "rules": "C"
+  },
+  {
+    "text": "Take them to the pads.",
+    "label": "C",
+    "llm": "B",
+    "seconds": 45.72053826099989,
+    "rules": "C"
+  },
+  {
+    "text": "Put red and blue on the north pad.",
+    "label": "C",
+    "llm": "B",
+    "seconds": 48.30200068400018,
+    "rules": "C"
+  }
+]

@@ -1,0 +1,181 @@
+seed,case,policy,instruction,code,attempts,wrong,clarify,success,recovered,status,seconds,steps
+100,nominal,open,Carry red south and blue north.,B,2,0,False,True,False,complete,19.28,9640
+100,nominal,verify,Carry red south and blue north.,B,2,0,False,True,False,complete,19.28,9640
+100,nominal,adaptive,Carry red south and blue north.,B,2,0,False,True,False,complete,19.28,9640
+100,shift,open,Carry red south and blue north.,B,2,0,False,False,False,unverified miss,19.58,9790
+100,shift,verify,Carry red south and blue north.,B,1,0,False,False,False,miss,9.74,4870
+100,shift,adaptive,Carry red south and blue north.,B,3,0,False,True,True,complete,29.9,14950
+100,jam,open,Carry red south and blue north.,B,2,0,False,False,False,unverified miss,19.28,9640
+100,jam,verify,Carry red south and blue north.,B,1,0,False,False,False,miss,9.44,4720
+100,jam,adaptive,Carry red south and blue north.,B,3,0,False,True,True,complete,28.52,14260
+100,ambiguous,open,Put a cube on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+100,ambiguous,verify,Put a cube on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+100,ambiguous,adaptive,Put a cube on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+100,reversed,open,Carry red south and blue north.,B,2,0,False,True,False,complete,18.92,9460
+100,reversed,verify,Carry red south and blue north.,B,2,0,False,True,False,complete,18.92,9460
+100,reversed,adaptive,Carry red south and blue north.,B,2,0,False,True,False,complete,18.92,9460
+101,nominal,open,Put blue on the north target and red on the south target.,B,2,0,False,True,False,complete,18.64,9320
+101,nominal,verify,Put blue on the north target and red on the south target.,B,2,0,False,True,False,complete,18.64,9320
+101,nominal,adaptive,Put blue on the north target and red on the south target.,B,2,0,False,True,False,complete,18.64,9320
+101,shift,open,Put blue on the north target and red on the south target.,B,2,0,False,False,False,unverified miss,18.94,9470
+101,shift,verify,Put blue on the north target and red on the south target.,B,1,0,False,False,False,miss,9.72,4860
+101,shift,adaptive,Put blue on the north target and red on the south target.,B,3,0,False,True,True,complete,28.82,14410
+101,jam,open,Put blue on the north target and red on the south target.,B,2,0,False,False,False,unverified miss,18.64,9320
+101,jam,verify,Put blue on the north target and red on the south target.,B,1,0,False,False,False,miss,9.42,4710
+101,jam,adaptive,Put blue on the north target and red on the south target.,B,3,0,False,True,True,complete,27.86,13930
+101,ambiguous,open,Sort red and blue.,C,0,0,True,False,False,clarify,0.2,100
+101,ambiguous,verify,Sort red and blue.,C,0,0,True,False,False,clarify,0.2,100
+101,ambiguous,adaptive,Sort red and blue.,C,0,0,True,False,False,clarify,0.2,100
+101,reversed,open,Put blue on the north target and red on the south target.,B,2,0,False,True,False,complete,18.5,9250
+101,reversed,verify,Put blue on the north target and red on the south target.,B,2,0,False,True,False,complete,18.5,9250
+101,reversed,adaptive,Put blue on the north target and red on the south target.,B,2,0,False,True,False,complete,18.5,9250
+102,nominal,open,"South for red, north for blue.",B,2,0,False,True,False,complete,19.64,9820
+102,nominal,verify,"South for red, north for blue.",B,2,0,False,True,False,complete,19.64,9820
+102,nominal,adaptive,"South for red, north for blue.",B,2,0,False,True,False,complete,19.64,9820
+102,shift,open,"South for red, north for blue.",B,2,0,False,False,False,unverified miss,19.94,9970
+102,shift,verify,"South for red, north for blue.",B,1,0,False,False,False,miss,10.68,5340
+102,shift,adaptive,"South for red, north for blue.",B,3,0,False,True,True,complete,29.18,14590
+102,jam,open,"South for red, north for blue.",B,2,0,False,False,False,unverified miss,19.64,9820
+102,jam,verify,"South for red, north for blue.",B,1,0,False,False,False,miss,10.38,5190
+102,jam,adaptive,"South for red, north for blue.",B,3,0,False,True,True,complete,29.82,14910
+102,ambiguous,open,Take them to the pads.,C,0,0,True,False,False,clarify,0.2,100
+102,ambiguous,verify,Take them to the pads.,C,0,0,True,False,False,clarify,0.2,100
+102,ambiguous,adaptive,Take them to the pads.,C,0,0,True,False,False,clarify,0.2,100
+102,reversed,open,"South for red, north for blue.",B,2,0,False,True,False,complete,19.46,9730
+102,reversed,verify,"South for red, north for blue.",B,2,0,False,True,False,complete,19.46,9730
+102,reversed,adaptive,"South for red, north for blue.",B,2,0,False,True,False,complete,19.46,9730
+103,nominal,open,"Blue belongs up north, red down south.",B,2,0,False,True,False,complete,19.7,9850
+103,nominal,verify,"Blue belongs up north, red down south.",B,2,0,False,True,False,complete,19.7,9850
+103,nominal,adaptive,"Blue belongs up north, red down south.",B,2,0,False,True,False,complete,19.7,9850
+103,shift,open,"Blue belongs up north, red down south.",B,2,0,False,False,False,unverified miss,20.0,10000
+103,shift,verify,"Blue belongs up north, red down south.",B,1,0,False,False,False,miss,10.1,5050
+103,shift,adaptive,"Blue belongs up north, red down south.",B,3,0,False,True,True,complete,29.2,14600
+103,jam,open,"Blue belongs up north, red down south.",B,2,0,False,False,False,unverified miss,19.7,9850
+103,jam,verify,"Blue belongs up north, red down south.",B,1,0,False,False,False,miss,9.8,4900
+103,jam,adaptive,"Blue belongs up north, red down south.",B,3,0,False,True,True,complete,29.3,14650
+103,ambiguous,open,Put red and blue on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+103,ambiguous,verify,Put red and blue on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+103,ambiguous,adaptive,Put red and blue on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+103,reversed,open,"Blue belongs up north, red down south.",B,2,0,False,True,False,complete,20.14,10070
+103,reversed,verify,"Blue belongs up north, red down south.",B,2,0,False,True,False,complete,20.14,10070
+103,reversed,adaptive,"Blue belongs up north, red down south.",B,2,0,False,True,False,complete,20.14,10070
+104,nominal,open,"Move the red cube north, then the blue one south.",A,2,0,False,True,False,complete,19.28,9640
+104,nominal,verify,"Move the red cube north, then the blue one south.",A,2,0,False,True,False,complete,19.28,9640
+104,nominal,adaptive,"Move the red cube north, then the blue one south.",A,2,0,False,True,False,complete,19.28,9640
+104,shift,open,"Move the red cube north, then the blue one south.",A,2,0,False,False,False,unverified miss,19.58,9790
+104,shift,verify,"Move the red cube north, then the blue one south.",A,1,0,False,False,False,miss,9.64,4820
+104,shift,adaptive,"Move the red cube north, then the blue one south.",A,3,0,False,True,True,complete,29.88,14940
+104,jam,open,"Move the red cube north, then the blue one south.",A,2,0,False,False,False,unverified miss,19.28,9640
+104,jam,verify,"Move the red cube north, then the blue one south.",A,1,0,False,False,False,miss,9.34,4670
+104,jam,adaptive,"Move the red cube north, then the blue one south.",A,3,0,False,True,True,complete,28.42,14210
+104,ambiguous,open,Put a cube on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+104,ambiguous,verify,Put a cube on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+104,ambiguous,adaptive,Put a cube on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+104,reversed,open,"Move the red cube north, then the blue one south.",A,2,0,False,True,False,complete,19.18,9590
+104,reversed,verify,"Move the red cube north, then the blue one south.",A,2,0,False,True,False,complete,19.18,9590
+104,reversed,adaptive,"Move the red cube north, then the blue one south.",A,2,0,False,True,False,complete,19.18,9590
+105,nominal,open,Blue goes south. Red goes north.,A,2,0,False,True,False,complete,19.64,9820
+105,nominal,verify,Blue goes south. Red goes north.,A,2,0,False,True,False,complete,19.64,9820
+105,nominal,adaptive,Blue goes south. Red goes north.,A,2,0,False,True,False,complete,19.64,9820
+105,shift,open,Blue goes south. Red goes north.,A,2,0,False,False,False,unverified miss,19.94,9970
+105,shift,verify,Blue goes south. Red goes north.,A,1,0,False,False,False,miss,9.68,4840
+105,shift,adaptive,Blue goes south. Red goes north.,A,2,0,False,False,False,ik,11.38,5690
+105,jam,open,Blue goes south. Red goes north.,A,2,0,False,False,False,unverified miss,19.64,9820
+105,jam,verify,Blue goes south. Red goes north.,A,1,0,False,False,False,miss,9.38,4690
+105,jam,adaptive,Blue goes south. Red goes north.,A,3,0,False,True,True,complete,28.82,14410
+105,ambiguous,open,Sort red and blue.,C,0,0,True,False,False,clarify,0.2,100
+105,ambiguous,verify,Sort red and blue.,C,0,0,True,False,False,clarify,0.2,100
+105,ambiguous,adaptive,Sort red and blue.,C,0,0,True,False,False,clarify,0.2,100
+105,reversed,open,Blue goes south. Red goes north.,A,2,0,False,True,False,complete,19.7,9850
+105,reversed,verify,Blue goes south. Red goes north.,A,2,0,False,True,False,complete,19.7,9850
+105,reversed,adaptive,Blue goes south. Red goes north.,A,2,0,False,True,False,complete,19.7,9850
+106,nominal,open,North gets red and south gets blue.,A,2,0,False,True,False,complete,19.6,9800
+106,nominal,verify,North gets red and south gets blue.,A,2,0,False,True,False,complete,19.6,9800
+106,nominal,adaptive,North gets red and south gets blue.,A,2,0,False,True,False,complete,19.6,9800
+106,shift,open,North gets red and south gets blue.,A,2,0,False,False,False,unverified miss,19.9,9950
+106,shift,verify,North gets red and south gets blue.,A,1,0,False,False,False,miss,9.64,4820
+106,shift,adaptive,North gets red and south gets blue.,A,3,0,False,True,True,complete,29.52,14760
+106,jam,open,North gets red and south gets blue.,A,2,0,False,False,False,unverified miss,19.6,9800
+106,jam,verify,North gets red and south gets blue.,A,1,0,False,False,False,miss,9.34,4670
+106,jam,adaptive,North gets red and south gets blue.,A,3,0,False,True,True,complete,28.74,14370
+106,ambiguous,open,Take them to the pads.,C,0,0,True,False,False,clarify,0.2,100
+106,ambiguous,verify,Take them to the pads.,C,0,0,True,False,False,clarify,0.2,100
+106,ambiguous,adaptive,Take them to the pads.,C,0,0,True,False,False,clarify,0.2,100
+106,reversed,open,North gets red and south gets blue.,A,2,0,False,True,False,complete,19.72,9860
+106,reversed,verify,North gets red and south gets blue.,A,2,0,False,True,False,complete,19.72,9860
+106,reversed,adaptive,North gets red and south gets blue.,A,2,0,False,True,False,complete,19.72,9860
+107,nominal,open,Place blue on the southern pad and red on the northern pad.,A,2,0,False,True,False,complete,18.58,9290
+107,nominal,verify,Place blue on the southern pad and red on the northern pad.,A,2,0,False,True,False,complete,18.58,9290
+107,nominal,adaptive,Place blue on the southern pad and red on the northern pad.,A,2,0,False,True,False,complete,18.58,9290
+107,shift,open,Place blue on the southern pad and red on the northern pad.,A,2,0,False,False,False,unverified miss,18.88,9440
+107,shift,verify,Place blue on the southern pad and red on the northern pad.,A,1,0,False,False,False,miss,9.68,4840
+107,shift,adaptive,Place blue on the southern pad and red on the northern pad.,A,2,0,False,False,False,ik,11.42,5710
+107,jam,open,Place blue on the southern pad and red on the northern pad.,A,2,0,False,False,False,unverified miss,18.58,9290
+107,jam,verify,Place blue on the southern pad and red on the northern pad.,A,1,0,False,False,False,miss,9.38,4690
+107,jam,adaptive,Place blue on the southern pad and red on the northern pad.,A,3,0,False,True,True,complete,27.76,13880
+107,ambiguous,open,Put red and blue on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+107,ambiguous,verify,Put red and blue on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+107,ambiguous,adaptive,Put red and blue on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+107,reversed,open,Place blue on the southern pad and red on the northern pad.,A,2,0,False,True,False,complete,18.64,9320
+107,reversed,verify,Place blue on the southern pad and red on the northern pad.,A,2,0,False,True,False,complete,18.64,9320
+107,reversed,adaptive,Place blue on the southern pad and red on the northern pad.,A,2,0,False,True,False,complete,18.64,9320
+108,nominal,open,Carry red south and blue north.,B,2,0,False,True,False,complete,19.76,9880
+108,nominal,verify,Carry red south and blue north.,B,2,0,False,True,False,complete,19.76,9880
+108,nominal,adaptive,Carry red south and blue north.,B,2,0,False,True,False,complete,19.76,9880
+108,shift,open,Carry red south and blue north.,B,2,0,False,False,False,unverified miss,20.06,10030
+108,shift,verify,Carry red south and blue north.,B,1,0,False,False,False,miss,9.74,4870
+108,shift,adaptive,Carry red south and blue north.,B,3,0,False,True,True,complete,30.36,15180
+108,jam,open,Carry red south and blue north.,B,2,0,False,False,False,unverified miss,19.76,9880
+108,jam,verify,Carry red south and blue north.,B,1,0,False,False,False,miss,9.44,4720
+108,jam,adaptive,Carry red south and blue north.,B,3,0,False,True,True,complete,29.0,14500
+108,ambiguous,open,Put a cube on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+108,ambiguous,verify,Put a cube on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+108,ambiguous,adaptive,Put a cube on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+108,reversed,open,Carry red south and blue north.,B,2,0,False,True,False,complete,19.6,9800
+108,reversed,verify,Carry red south and blue north.,B,2,0,False,True,False,complete,19.6,9800
+108,reversed,adaptive,Carry red south and blue north.,B,2,0,False,True,False,complete,19.6,9800
+109,nominal,open,Put blue on the north target and red on the south target.,B,2,0,False,True,False,complete,18.66,9330
+109,nominal,verify,Put blue on the north target and red on the south target.,B,2,0,False,True,False,complete,18.66,9330
+109,nominal,adaptive,Put blue on the north target and red on the south target.,B,2,0,False,True,False,complete,18.66,9330
+109,shift,open,Put blue on the north target and red on the south target.,B,2,0,False,False,False,unverified miss,18.96,9480
+109,shift,verify,Put blue on the north target and red on the south target.,B,1,0,False,False,False,miss,9.72,4860
+109,shift,adaptive,Put blue on the north target and red on the south target.,B,2,0,False,False,False,ik,11.42,5710
+109,jam,open,Put blue on the north target and red on the south target.,B,2,0,False,False,False,unverified miss,18.66,9330
+109,jam,verify,Put blue on the north target and red on the south target.,B,1,0,False,False,False,miss,9.42,4710
+109,jam,adaptive,Put blue on the north target and red on the south target.,B,3,0,False,True,True,complete,27.88,13940
+109,ambiguous,open,Sort red and blue.,C,0,0,True,False,False,clarify,0.2,100
+109,ambiguous,verify,Sort red and blue.,C,0,0,True,False,False,clarify,0.2,100
+109,ambiguous,adaptive,Sort red and blue.,C,0,0,True,False,False,clarify,0.2,100
+109,reversed,open,Put blue on the north target and red on the south target.,B,2,0,False,True,False,complete,18.58,9290
+109,reversed,verify,Put blue on the north target and red on the south target.,B,2,0,False,True,False,complete,18.58,9290
+109,reversed,adaptive,Put blue on the north target and red on the south target.,B,2,0,False,True,False,complete,18.58,9290
+110,nominal,open,"South for red, north for blue.",B,2,0,False,True,False,complete,18.66,9330
+110,nominal,verify,"South for red, north for blue.",B,2,0,False,True,False,complete,18.66,9330
+110,nominal,adaptive,"South for red, north for blue.",B,2,0,False,True,False,complete,18.66,9330
+110,shift,open,"South for red, north for blue.",B,2,0,False,False,False,unverified miss,18.96,9480
+110,shift,verify,"South for red, north for blue.",B,1,0,False,False,False,miss,9.74,4870
+110,shift,adaptive,"South for red, north for blue.",B,3,0,False,True,True,complete,28.92,14460
+110,jam,open,"South for red, north for blue.",B,2,0,False,False,False,unverified miss,18.66,9330
+110,jam,verify,"South for red, north for blue.",B,1,0,False,False,False,miss,9.44,4720
+110,jam,adaptive,"South for red, north for blue.",B,3,0,False,True,True,complete,27.9,13950
+110,ambiguous,open,Take them to the pads.,C,0,0,True,False,False,clarify,0.2,100
+110,ambiguous,verify,Take them to the pads.,C,0,0,True,False,False,clarify,0.2,100
+110,ambiguous,adaptive,Take them to the pads.,C,0,0,True,False,False,clarify,0.2,100
+110,reversed,open,"South for red, north for blue.",B,2,0,False,True,False,complete,18.52,9260
+110,reversed,verify,"South for red, north for blue.",B,2,0,False,True,False,complete,18.52,9260
+110,reversed,adaptive,"South for red, north for blue.",B,2,0,False,True,False,complete,18.52,9260
+111,nominal,open,"Blue belongs up north, red down south.",B,2,0,False,True,False,complete,19.44,9720
+111,nominal,verify,"Blue belongs up north, red down south.",B,2,0,False,True,False,complete,19.44,9720
+111,nominal,adaptive,"Blue belongs up north, red down south.",B,2,0,False,True,False,complete,19.44,9720
+111,shift,open,"Blue belongs up north, red down south.",B,2,0,False,False,False,unverified miss,19.74,9870
+111,shift,verify,"Blue belongs up north, red down south.",B,1,0,False,False,False,miss,10.52,5260
+111,shift,adaptive,"Blue belongs up north, red down south.",B,3,0,False,True,True,complete,28.96,14480
+111,jam,open,"Blue belongs up north, red down south.",B,2,0,False,False,False,unverified miss,19.44,9720
+111,jam,verify,"Blue belongs up north, red down south.",B,1,0,False,False,False,miss,10.22,5110
+111,jam,adaptive,"Blue belongs up north, red down south.",B,3,0,False,True,True,complete,29.46,14730
+111,ambiguous,open,Put red and blue on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+111,ambiguous,verify,Put red and blue on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+111,ambiguous,adaptive,Put red and blue on the north pad.,C,0,0,True,False,False,clarify,0.2,100
+111,reversed,open,"Blue belongs up north, red down south.",B,2,0,False,True,False,complete,19.68,9840
+111,reversed,verify,"Blue belongs up north, red down south.",B,2,0,False,True,False,complete,19.68,9840
+111,reversed,adaptive,"Blue belongs up north, red down south.",B,2,0,False,True,False,complete,19.68,9840

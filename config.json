@@ -1,0 +1,1 @@
+{"first_seed":100,"count":12,"conditions":["nominal","shift","jam","ambiguous","reversed"],"policies":["open","verify","adaptive"],"budget":3,"threshold":0.035}
