@@ -25,7 +25,16 @@ test = [
 def rules(s):
     if re.search(r"\b(no|never|not|avoid|except|don.t|instead|either|or)\b", s.lower()):
         return "C"
-    words = re.findall(r"red|blue|north|south", s.lower())
+    # Match complete allocation terms, not substrings of unrelated words.
+    tokens = re.findall(r"\b[a-z]+(?:[-'][a-z]+)*\b", s.lower())
+    if {"east", "west", "eastern", "western"} & set(tokens):
+        return "C"
+    directions = {"northern": "north", "southern": "south"}
+    words = [
+        directions.get(word, word)
+        for word in tokens
+        if word in {"red", "blue", "north", "south", "northern", "southern"}
+    ]
     if len(words) != 4 or len(set(words)) != 4:
         return "C"
     pair = set(words[:2])
